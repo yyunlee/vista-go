@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>vista</title>
+<meta name="apple-mobile-web-app-title" content="vista">
+<meta name="robots" content="noindex,nofollow">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-512.png">
+<script>
+  var VISTA = "https://claude.ai/artifact/RAqjQoWoof6gpPKnWyPLDL";
+  // 홈 화면 아이콘으로 열면(주소에 ?go) 바로 vista 로 보냄
+  if (location.search.indexOf("go") > -1) location.replace(VISTA);
+  // 처음 열었을 때는 안내를 보여 주고, 주소만 ?go 로 바꿔 둠 → 홈 화면에 추가하면 ?go 주소가 저장됨
+  else history.replaceState(null, "", location.pathname + "?go");
+</script>
+<style>
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;color:#2e2f38;background:#fff;word-break:keep-all;-webkit-font-smoothing:antialiased}
+  main{max-width:420px;margin:0 auto;padding:56px 24px calc(40px + env(safe-area-inset-bottom))}
+  .logo{display:block;height:44px;width:auto;margin-bottom:36px}
+  h1{font-size:22px;font-weight:700;letter-spacing:-.02em;margin:0 0 8px}
+  p.lead{font-size:15px;line-height:1.55;color:#6b6d78;margin:0 0 28px}
+  ol{margin:0 0 32px;padding:0;list-style:none;counter-reset:s}
+  li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid #ececf1;font-size:15px;line-height:1.5}
+  li:last-child{border-bottom:1px solid #ececf1}
+  li::before{content:counter(s);flex:none;width:24px;height:24px;border-radius:12px;background:#2e2f38;color:#fff;font-size:13px;font-weight:600;display:grid;place-items:center;margin-top:1px}
+  li small{display:block;color:#6b6d78;font-size:13px;margin-top:2px}
+  a.go{display:block;text-align:center;background:#007aff;color:#fff;text-decoration:none;font-size:16px;font-weight:600;padding:15px;border-radius:14px}
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="logo.png" alt="vista">
+  <h1>홈 화면에 vista 추가하기</h1>
+  <p class="lead">추가해 두면 vista 로고 아이콘을 눌러 바로 열 수 있어요.</p>
+  <ol>
+    <li><div>Safari 아래쪽 <b>공유</b> 버튼을 눌러요.</div></li>
+    <li><div><b>홈 화면에 추가</b>를 눌러요.</div></li>
+    <li><div><b>웹 앱으로 열기</b>를 꺼요.<small>켜 두면 claude.ai에 다시 로그인해야 해요.</small></div></li>
+    <li><div>오른쪽 위 <b>추가</b>를 누르면 끝이에요.</div></li>
+  </ol>
+  <a class="go" href="https://claude.ai/artifact/RAqjQoWoof6gpPKnWyPLDL">지금 vista 열기</a>
+</main>
+</body>
+</html>
